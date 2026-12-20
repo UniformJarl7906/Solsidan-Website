@@ -178,10 +178,13 @@ h3 { font-size: 1.45rem; }
 .fallback-note a { color: var(--accent-strong); font-weight: 700; text-underline-offset: .2em; }
 
 .update-card { display: grid; grid-template-columns: minmax(0, 1fr) minmax(240px, .8fr); gap: 2rem; padding: clamp(1.5rem, 4vw, 2.5rem); border: 1px solid var(--line); border-radius: var(--radius-lg); background: var(--glass); backdrop-filter: blur(14px); }
+.update-card--article { grid-template-columns: 1fr; }
 .update-card + .update-card { margin-top: 1rem; }
 .update-meta { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; margin-bottom: 1rem; color: var(--faint); font-size: .85rem; }
 .update-meta strong { color: var(--accent); }
+.update-card h3 { margin-top: 1.4rem; }
 .update-summary { margin: .7rem 0 0; color: var(--muted); }
+.update-summary a { color: var(--accent-strong); font-weight: 700; text-underline-offset: .2em; }
 .changelog { margin-top: 1.25rem; padding-left: 1.2rem; color: var(--muted); }
 .changelog li + li { margin-top: .45rem; }
 .video-placeholder { display: grid; min-height: 210px; place-items: center; padding: 1.5rem; border: 1px dashed var(--line-strong); border-radius: var(--radius); color: var(--muted); text-align: center; background: rgb(0 0 0 / 12%); }
