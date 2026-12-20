@@ -1,0 +1,8 @@
+# Tillfälliga verktyg och lokala filer
+.pdf-tools/
+node_modules/
+
+# Operativsystem
+.DS_Store
+Thumbs.db
+Desktop.ini
