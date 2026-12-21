@@ -10,6 +10,7 @@ rules.html              Omdirigering till /regler/
 regler/index.html       Permanent offentlig adress för regelverket
 forum.html              Forumöversikt och kategoristruktur
 updates.html            Development Update-sida
+supporter.html          Planerade supporterpaket och supporter-PDF
 about.html              Om Solsidan och tillgänglighet
 assets/css/style.css    Design och layout
 assets/js/main.js       Navigation och enkla interaktioner
@@ -34,6 +35,7 @@ Kontrollera även:
 - `http://localhost:8000/regler/`
 - `http://localhost:8000/forum.html`
 - `http://localhost:8000/updates.html`
+- `http://localhost:8000/supporter.html`
 - `http://localhost:8000/about.html`
 
 ## Publicering på GitHub Pages

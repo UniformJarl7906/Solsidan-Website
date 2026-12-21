@@ -6,14 +6,14 @@ Detta är en statisk webbplats för Solsidan Roleplay. Projektet ska vara lätt 
 
 - Hela webbplatsen ska vara på svenska.
 - Använd inte Staffhandboken eller annan intern personalinformation i detta repository.
-- Publicera bara det offentliga regelverket i `assets/pdf/Solsidan_Rebirth_Regelverk.pdf`.
+- Publicera bara offentliga dokument i `assets/pdf/`, till exempel `Solsidan_Rebirth_Regelverk.pdf` och `Solsidan_Rebirth_Supporterpaket.pdf`.
 - Visa inga påhittade spelarstatistik, öppningsdatum, serverstatus, användare eller inlägg.
 - Lagra inga hemligheter, API-nycklar eller tokens i frontend-koden.
 - Minimizera externa beroenden. Google Fonts är för närvarande den enda externa resursen.
 
 ## Struktur
 
-- `index.html`, `rules.html`, `forum.html`, `updates.html`, `about.html`: sidor i roten.
+- `index.html`, `rules.html`, `forum.html`, `updates.html`, `supporter.html`, `about.html`: sidor i roten.
 - `regler/index.html`: permanent publik adress för regelverket. `rules.html` är bara en omdirigering.
 - `assets/`: CSS, JavaScript, bilder och PDF.
 - `README.md`: installation, publicering och framtida utveckling.
