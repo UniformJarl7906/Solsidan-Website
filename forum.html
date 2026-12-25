@@ -11,6 +11,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/auth.css">
+  <script src="assets/js/auth.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Hoppa till huvudinnehåll</a>
@@ -48,15 +50,15 @@
           <div>
             <p class="eyebrow">Forum</p>
             <h1 id="forum-title">En plats för communityn att växa tillsammans.</h1>
-            <p class="lede">Forumets struktur är förberedd för kategorier, trådar, användarprofiler och framtida inlägg. Användarkonton, svar och publicering aktiveras först när databas och autentisering är på plats.</p>
+            <p class="lede">Forumets struktur är förberedd för kategorier, trådar, användarprofiler och framtida inlägg. Du kan logga in med Discord. Möjligheten att skriva inlägg och svar kommer senare.</p>
           </div>
-          <aside class="profile-preview" aria-label="Förhandsvisning av användarprofil">
+          <aside class="profile-preview" aria-label="Discord-profil">
             <span>Profilvy</span>
             <div class="profile-row">
               <div class="avatar" aria-hidden="true">S</div>
-              <strong>Inloggning inte aktiverad</strong>
+              <strong>Logga in via menyn</strong>
             </div>
-            <span class="disabled-pill">Kommer senare</span>
+            <span class="disabled-pill">Inlägg kommer senare</span>
           </aside>
         </div>
 
@@ -233,7 +235,7 @@
               <section class="card">
                 <h2>Aktiveras senare</h2>
                 <ul>
-                  <li>Användarkonton och inloggning</li>
+                  <li>Forumprofiler</li>
                   <li>Skapa tråd och svar</li>
                   <li>Profilbilder och signaturer</li>
                   <li>Sök i forumet</li>
@@ -242,7 +244,7 @@
               </section>
               <section class="card">
                 <h2>Databas och backend</h2>
-                <p>GitHub Pages kan inte köra en egen server. Nästa steg är att välja en säker backend, exempelvis Supabase eller en egen API-tjänst, efter godkännande.</p>
+                <p>Discord-inloggningen hanteras via Cloudflare Workers. Forumet har ännu ingen lagring för inlägg och svar.</p>
               </section>
             </aside>
           </div>

@@ -66,13 +66,9 @@ Lägg den nya PDF-filen i `assets/pdf/Solsidan_Rebirth_Regelverk.pdf` med samma 
 
 ## Forumets framtid
 
-Nuvarande forum är en frontend-prototyp. Det finns inga användarkonton, inlägg, databaser eller fungerande inloggningar.
+Discord-inloggningen använder Solsidan API 1.1.0 på Cloudflare Workers. Forumets inlägg och svar är fortfarande en prototyp. Publicera filerna i roten på GitHub Pages och behåll samma FRONTEND_URL inklusive avslutande snedstreck. Inloggning kräver samma flik och sessionStorage. Workern tillåter bara den konfigurerade webbplatsens ursprung. Testa med Discord på den publicerade sidan.
 
-För att aktivera riktiga funktioner bör du senare välja en backend-lösning. Exempel:
-
-- **Supabase:** auth, databas och lagring via API. Kräver externt konto och nycklar.
-- **Egen backend:** en API-tjänst med valfri databas.
-- **GitHub-baserad datalagring:** ej rekommenderat för ett aktivt forum.
+Låt bara betrodd kod köras på samma webbursprung, även i andra projekt under samma github.io-värd. Sessionsnyckeln är åtkomlig för JavaScript i fliken. Använd aldrig profiluppgifter från klienten för att ge åtkomst till skyddade funktioner. Kontrollera aktuella roller på servern först.
 
 Innan externa tjänster skapas behöver du godkänna kostnader, konton och dataskyddsval.
 
